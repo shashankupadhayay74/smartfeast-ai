@@ -1,9 +1,14 @@
-# Python 3 uses only the standard library for the agent registry.
-# No third-party Python packages are required.
+# Project technologies and development tools
+# Python 3
+# JavaScript
+# React
+# JSX
+# HTML5
+# CSS3
+# Vite
+# Node.js
+# npm
+# OpenAI Codex
 
-# Web dependencies (run npm ci in frontend/ with Node.js 24)
-# react@19.3.0
-# react-dom@19.3.0
-# vite@8.3.0
-
-# SQLite is included in Node.js via node:sqlite.
+# Python uses only the standard library.
+# Install web dependencies with npm ci in frontend/ using Node.js 24.
