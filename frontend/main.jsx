@@ -7,7 +7,6 @@ const {names,intros,concepts,gallery,history,offer,service,story,process:steps}=
 const paths=['/','/our-concepts','/about-us','/gallery','/contact','/book-an-event']
 const current=Math.max(0,paths.indexOf(location.pathname.replace(/\/$/,'')||'/'))
 document.title=names[current]+' | SmartFeast AI'
-const email='info@smartfeast.example'
 function Logo(){
   return <a className="logo" href="/" aria-label="SmartFeast AI home">
     <svg viewBox="0 0 64 64" width="44" aria-hidden="true">
@@ -26,16 +25,16 @@ function Header(){
     <a key={name} href={paths[i]} aria-current={current===i?'page':undefined}>{name}</a>)}</nav><Book>Book an Event</Book></div></header>
 }
 function Details(){
-  return <><a href={'mailto:'+email}>{email}</a><a href="tel:+4511111111">+45 11 11 11 11</a></>
+  return <><a href="/contact#enquiry">Send a message</a><a href="/book-an-event">Request a quote</a></>
 }
 function Footer(){
   return <>
     {current!==5&&<section className="invite"><div className="wrap row"><h2>Let’s plan your event.</h2><Book/></div></section>}
     <footer><div className="wrap"><div className="row">
-      <div><Logo/><p>SmartFeast AI<br/>ABC 20, 2000</p></div>
+      <div><Logo/><p>SmartFeast AI<br/>Event catering</p></div>
       <div><small>Explore</small>{[1,2,3].map(i=><a key={i} href={paths[i]}>{names[i]}</a>)}</div>
       <div><small>Contact</small><Details/></div>
-    </div><div className="row legal">© SmartFeast AI<span>www.smartfeast.example</span></div></div></footer>
+    </div><div className="row legal">© SmartFeast AI<span>Corporate events</span></div></div></footer>
   </>
 }
 function Photo({id,alt='',...props}){
@@ -57,9 +56,9 @@ function Home(){
       <p>{body}</p><div className="actions"><Book/><a href={paths[1]}>{link}</a></div></div>
       <Photo id="food" alt="Dinner service with wine and plated dishes" loading="eager" fetchPriority="high"/>
     </section>
-    <div className="wrap row clients"><small>Our clients</small>
-      <div><svg width="54" viewBox="0 0 64 64"><path fill="none" stroke="currentColor" strokeWidth="3" d="M8 13Q26 26 54 7C48 36 56 56 34 57Q15 56 8 13ZM18 18L25 52M26 18L32 56M34 16L39 55M42 14L46 48"/></svg><span><small>Embassy of</small>Ireland</span></div>
-      <div><svg width="54" viewBox="0 0 60 60"><path fill="currentColor" d="M5 10H59L48 21H5ZM5 27H49L38 38H5ZM5 44H39L28 55H5Z"/></svg>Bancolombia</div>
+    <div className="wrap row clients"><small>Event formats</small>
+      <div>Team celebrations</div>
+      <div>Formal dinners</div>
     </div>
     <section className="band"><div className="wrap split"><Photo id="hands"/><div><small>{history[0]}</small><h2>{history[1]}</h2><p>{history[2]}</p><a href={paths[2]}>{history[3]}</a></div></div></section>
     <section className="wrap offers"><small>{offer[0]}</small><h2>{offer[1]}</h2>
@@ -119,19 +118,19 @@ function Enquiry(){
       const result=await response.json()
       if(response.status===201&&result.reference)update({reference:result.reference})
       else update({error:result.error||'Please try again.'})
-    }catch{update({error:'We could not confirm your request. Please contact us by email.'})}
+    }catch{update({error:'We could not confirm your request. Please try again later.'})}
   }
   if(status.reference)return <section className="wrap confirmation" role="status">
     <small>Reference {status.reference}</small><h2>{book?'Quote request received':'Message received'}</h2>
     <p>{book?'Your request is saved. Your event date still needs confirmation.':'Your message is saved in our enquiry inbox.'}</p>
     <a className="btn" href="/">Back to home &rarr;</a></section>
   return <section className={'wrap enquiry '+(book?'booking':'contact')}>
-    {!book&&<aside><small>SmartFeast AI</small><h2>Get in touch</h2><Details/><p>ABC 20, 2000</p></aside>}
-    <form onSubmit={prepare} aria-busy={!!status.busy}>
+    {!book&&<aside><small>SmartFeast AI</small><h2>Get in touch</h2><Details/><p>Event catering</p></aside>}
+    <form id="enquiry" onSubmit={prepare} aria-busy={!!status.busy}>
       <h3 className="full">{book?'Your details':'Send a message'}</h3>
       <Field name="Name" hint="Your full name" full={!book}/>
       {book&&<Field name="Company name" hint="Your company"/>}
-      <Field type="email" name="Email" hint="you@company.dk"/><Field type="tel" name="Phone" hint="+45"/>
+      <Field type="email" name="Email" hint="Your email address"/><Field type="tel" name="Phone" hint="Your phone number"/>
       {book&&<>
         <h3 className="full">Your event</h3>
         <label className="full">Event type<select required name="Event type" defaultValue={concept?.name||""}><option disabled value="">Select an event concept</option>{concepts.map(c=><option key={c.id}>{c.name}</option>)}</select></label>
@@ -142,11 +141,11 @@ function Enquiry(){
       <label className="full">{book?'Wishes and comments':'Message'}<textarea maxLength={3000} name="Message" required={!book} placeholder={book?'Tell us about your venue, menu preferences or dietary needs.':'How can we help?'}/></label>
       <div className="full">
         <button disabled={status.busy} className="btn">{status.busy?'Saving...':book?'Get a Quote':'Send Message'}<span>&nearr;</span></button>
-        {status.error&&<p role="alert">{status.error} <a href={'mailto:'+email}>{email}</a></p>}
+        {status.error&&<p role="alert">{status.error}</p>}
         <p>We save your details to respond to this enquiry.{book?' Times are local to Copenhagen. This does not confirm a booking.':''}</p>
       </div>
     </form>
-    {book&&<aside><Photo id="dinner"/><div><small>Pricing</small><h3>Priced per person</h3><p>We’ll work with your budget to plan the menu, venue and service around your guest count.</p><h4>Prefer to talk?</h4><a href="tel:+4511111111">+45 11 11 11 11</a></div></aside>}
+    {book&&<aside><Photo id="dinner"/><div><small>Pricing</small><h3>Priced per person</h3><p>We’ll work with your budget to plan the menu, venue and service around your guest count.</p><h4>Have questions?</h4><a href="/contact">Send a message</a></div></aside>}
   </section>
 }
 const Page=[Home,Concepts,About,Gallery,Enquiry,Enquiry][current]

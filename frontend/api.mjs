@@ -61,6 +61,6 @@ export async function enquiries(req,res){
     send(201,{reference})
   }catch(e){
     if(e instanceof SyntaxError)return send(400,{error:'Invalid request.'})
-    send(500,{error:'Unable to save your enquiry. Please contact us by email.'})
+    send(500,{error:'Unable to save your enquiry. Please try again later.'})
   }
 }

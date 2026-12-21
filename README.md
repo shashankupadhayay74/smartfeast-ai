@@ -135,7 +135,3 @@ The website and enquiry inbox run locally. A request does not reserve a date or 
 - Send an email receipt with the enquiry reference.
 - Add a staff dashboard to search enquiries and track follow-ups.
 - Expand the automated tests to cover invalid dates and request limits.
-
-## Author
-
-**Shashank Upadhayay** · [GitHub](https://github.com/shashankupadhayay74)
