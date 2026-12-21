@@ -8,7 +8,7 @@
 
 ## Overview
 
-SmartFeast AI is an event catering website developed for Mobility Food ApS, Denmark, using AI-assisted software development. Visitors can explore event concepts, browse photography and request a quote. Staff can review enquiries in a local SQLite inbox.
+SmartFeast AI is an event catering website built using AI-assisted software development. Visitors can explore event concepts, browse photography and request a quote. Staff can review enquiries in a local SQLite inbox.
 
 ## Objectives and features
 
