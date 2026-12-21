@@ -10,6 +10,39 @@
 
 SmartFeast AI is an event catering website built using AI-assisted software development. Visitors can explore event concepts, browse photography and request a quote. Staff can review enquiries in a local SQLite inbox.
 
+## Project Screenshots
+
+Select any screenshot to view it at full resolution.
+
+### Homepage
+
+<a href="screenshots/homepage.png">
+  <img src="screenshots/homepage.png" width="100%" alt="SmartFeast AI homepage with a plated dinner and links to book an event or explore event concepts">
+</a>
+
+<table>
+  <thead>
+    <tr>
+      <th width="50%">Menu</th>
+      <th width="50%">Book an Event</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="screenshots/menu.png">
+          <img src="screenshots/menu.png" width="100%" alt="Menu of six event concepts, including company parties, street food and fine dining">
+        </a>
+      </td>
+      <td width="50%" valign="top">
+        <a href="screenshots/book-an-event.png">
+          <img src="screenshots/book-an-event.png" width="100%" alt="Event quote form with blank contact fields beside a photo of a banquet table">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 ## Objectives and features
 
 - **Help visitors choose an event format.** Six responsive pages cover the home page, concepts, company background, gallery, contact and event requests.
