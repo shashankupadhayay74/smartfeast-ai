@@ -6,6 +6,8 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57)
 ![Python](https://img.shields.io/badge/Python-3-3776AB)
 
+## Overview
+
 SmartFeast AI is an event catering website developed for Mobility Food ApS, Denmark, using AI-assisted software development. Visitors can explore event concepts, browse photography and request a quote. Staff can review enquiries in a local SQLite inbox.
 
 ## Objectives and features
@@ -14,6 +16,27 @@ SmartFeast AI is an event catering website developed for Mobility Food ApS, Denm
 - **Make past work easy to explore.** Visitors can filter gallery photos and open them in a dialog.
 - **Collect useful details for a quote.** The event form captures company, concept, guest count, preferred date and time, and an optional budget in DKK. The server checks that the requested time is in the future in Copenhagen.
 - **Track each request.** Both forms return a reference after the server saves the enquiry. Staff can look up submissions from a private terminal.
+
+## Technologies Used
+
+| Technology | Role |
+| --- | --- |
+| React and React DOM 19.3.0 | Render the pages, gallery and forms |
+| CSS | Adapt layouts to desktop and mobile screens |
+| Vite 8.3.0 | Run the development server and build the site |
+| Node.js 24 | Serve the compiled site and validate enquiries |
+| SQLite | Store requests and their reference numbers |
+| Python 3 | List the registered agent placeholders |
+
+The [web package list](frontend/package.json) defines the npm dependencies. The [Python requirements file](requirements.txt) records that the agent registry uses only the standard library.
+
+## Project Workflow
+
+1. A visitor explores the event concepts and gallery.
+2. They submit a quote request or a general enquiry.
+3. The server checks the form and asks the visitor to correct invalid details.
+4. For a valid request, the server saves the details in SQLite and returns a reference number.
+5. Staff review the enquiry in the local inbox and follow up manually.
 
 ## Architecture
 
@@ -106,6 +129,12 @@ Stop the test server with Ctrl+C to discard the in-memory records.
 ## Development status
 
 The website and enquiry inbox run locally. A request does not reserve a date or send email. The Python agents and integration client are placeholders and run independently of the website. Photography, company details and data retention still need owner review before public launch.
+
+## Future Improvements
+
+- Send an email receipt with the enquiry reference.
+- Add a staff dashboard to search enquiries and track follow-ups.
+- Expand the automated tests to cover invalid dates and request limits.
 
 ## Author
 
