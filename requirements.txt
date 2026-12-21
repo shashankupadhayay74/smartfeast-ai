@@ -10,5 +10,3 @@
 # npm
 # OpenAI Codex
 
-# Python uses only the standard library.
-# Install web dependencies with npm ci in frontend/ using Node.js 24.
