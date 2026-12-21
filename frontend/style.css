@@ -1,0 +1,171 @@
+*{box-sizing:border-box}
+:root{--ink:#101229;--muted:#515464;--base:#fffcf5;--panel:#f4f0e7;--line:#d9d6cf;--accent:#875300;--gold:#ffc232;font:18px/1.55 Arial,sans-serif;color:var(--ink);background:var(--base)}
+body,h1,h2,h3,h4,p{margin:0}
+.wrap{width:min(89%,1280px);margin:auto}
+.row,.actions,.logo,nav,.clients>div{display:flex;align-items:center;justify-content:space-between;gap:24px}
+a,button{color:inherit;text-decoration:none;font-weight:700;cursor:pointer}
+a:hover,button:hover{color:var(--accent)}
+button{border:none;background:none;padding:0;font:inherit;font-weight:bold}
+.logo{justify-content:flex-start;gap:8px;font-size:28px;letter-spacing:-1.3px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{min-height:95px}
+nav{gap:clamp(20px,3vw,48px);font-size:16px}
+nav a{border-bottom:3px solid transparent;padding:8px 0}
+nav a[aria-current],nav a:hover{border-color:var(--gold)}
+.btn{background:var(--gold);color:#090a1d;display:inline-flex;align-items:center;justify-content:space-between;gap:28px;padding:0 22px;min-height:56px;min-width:210px;border-radius:9px;font-size:17px}
+.btn:hover{background:#ffad09;color:#090a1d}
+.btn span{font-size:23px}
+img{display:block;width:100%;object-fit:cover;border-radius:14px}
+small{display:block;font:bold 13px/1.4 Arial,sans-serif;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent)}
+h1,h2,h3{letter-spacing:-.04em;line-height:1.06}
+h1{font-size:clamp(44px,5.25vw,76px)}
+h2{font-size:clamp(36px,4.1vw,60px)}
+h3{font-size:34px}
+h4{font-size:22px}
+small+h1,small+h2,small+h3{margin-top:24px}
+p{color:var(--muted);margin:22px 0;white-space:pre-line}
+.split,.intro,.enquiry,.cards,.gallery,.offers>div,form{display:grid;gap:4%}
+.split{grid-template-columns:1fr 1fr;align-items:center;gap:8%}
+.hero{grid-template-columns:1.07fr 1fr;gap:3%;padding:32px 0 42px}
+.hero h1{font-size:min(6.39vw,92px);margin-top:38px}
+em{color:var(--accent);font-style:normal;font-size:.81em;white-space:nowrap}
+.hero small:before{content:'';display:inline-block;width:42px;border-top:3px solid currentColor;vertical-align:middle;margin-right:15px}
+.hero p{font-size:20px;max-width:530px;margin:28px 0 36px}
+.hero img{height:clamp(465px,43.33vw,624px)}
+.actions{justify-content:flex-start;gap:35px;font-size:17px}
+.clients{padding:42px 10% 62px 0;font-size:30px;font-weight:bold}
+.clients>div{gap:16px;line-height:1.1}
+.clients>div small{color:inherit}
+.band,footer,.booking aside{background:var(--panel)}
+.band,.offers,.philosophy{padding:84px 0}
+.band .split>img{height:460px}
+.band p,.intro p,.philosophy p{font-size:19px;line-height:1.65}
+.offers>div{grid-template-columns:repeat(4,1fr);gap:30px;margin-top:55px}
+.offers article{border-top:2px solid var(--gold);padding-top:22px}
+.offers p,.cards p,.step p{margin:12px 0 0;font-size:17px}
+.heading{margin-bottom:46px}
+.cards{grid-template-columns:repeat(3,1fr);gap:60px 28px;padding-bottom:82px}
+.cards img{aspect-ratio:1.44}
+.cards small{margin-top:28px}
+.cards h3{margin-top:14px;font-size:32px}
+.invite{background:var(--gold);padding:78px 0}
+.invite h2{font-size:clamp(40px,5vw,68px)}
+.invite .btn{color:white;background:#090a1d;min-width:265px}
+.invite .btn:hover{background:#34364a}
+footer{padding-top:58px;font-size:16px}
+footer .row{align-items:flex-start}
+footer small{margin:8px 0 20px}
+footer a:not(.logo),aside a{display:block;margin:5px 0}
+footer .row>div:last-child{font-size:20px;padding-right:10%}
+.legal{margin-top:38px;padding:22px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.intro{grid-template-columns:58% 38%;padding:64px 0 78px}
+.intro p{margin:36px 0 0}
+ul{list-style:none;padding:0;font-size:20px;font-weight:bold}
+li{padding:9px 0}
+li:before{content:'✓';margin-right:20px;color:var(--accent)}
+.wide{aspect-ratio:2.68}
+.step{position:relative;padding-left:52px;margin-top:42px}
+.step small{position:absolute;left:0;top:8px}
+.collage{position:relative;height:565px}
+.collage img{height:74%;width:78%;margin-left:auto}
+.collage img+img{position:absolute;bottom:0;left:-5%;width:58%;height:53%}
+.gallery{grid-template-columns:repeat(8,1fr);gap:50px 32px;padding-bottom:90px}
+.gallery>button{grid-column:span 5;text-align:left;font-size:21px}
+.gallery>button:nth-child(4n+2),.gallery>button:nth-child(4n+3){grid-column:span 3}
+.gallery img{height:min(31vw,433px);margin-bottom:18px}
+.gallery>button:hover img{filter:brightness(.88)}
+dialog{background:var(--base);border:none;border-radius:18px;width:min(95vw,1250px)}
+dialog::backdrop{background:#090a1def}
+dialog img{object-fit:contain;height:76vh}
+dialog button{padding:8px}
+.enquiry{align-items:start;padding-bottom:100px;gap:7%}
+.contact{grid-template-columns:41% 52%}
+.booking{grid-template-columns:60% 33%}
+aside{border-radius:14px;overflow:hidden}
+.contact aside{padding:210px 9% 85px;background:linear-gradient(#090a1d99,#090a1de6),url(/photos/plate.jpg) center/cover;color:white}
+.contact aside small{color:var(--gold)}
+.contact aside h2{margin-bottom:45px;font-size:48px}
+.contact aside p{color:white;margin-top:50px}
+aside a{font-size:23px;overflow-wrap:anywhere}
+.contact aside a:hover{color:var(--gold)}
+.booking img{aspect-ratio:1.6}
+.booking aside div{padding:36px}
+.booking h4,form h3:not(:first-child){border-top:1px solid var(--line);padding-top:36px;margin-top:20px}
+.booking aside a{color:var(--accent)}
+form{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px;font-size:16px}
+.full{grid-column:1/-1}
+label{font-weight:bold}
+input,textarea,select{display:block;margin-top:10px;padding:16px;border:1px solid #b4b1ac;border-radius:8px;background:var(--base);width:100%;font:400 16px Arial;color:var(--ink);min-height:60px}
+textarea{height:165px;resize:vertical}
+@media(max-width:1100px){
+ header .wrap{flex-wrap:wrap;padding:16px 0;gap:10px}
+ nav{order:3;width:100%;justify-content:center}
+ .actions{flex-wrap:wrap;gap:14px}
+ .offers>div{grid-template-columns:1fr 1fr}
+ .clients,footer .row>div:last-child{padding-right:0}
+ .booking aside div{padding:22px}
+}
+@media(max-width:800px){
+ .split,.intro,.enquiry,.cards,.offers>div,form,.gallery{grid-template-columns:100%;gap:30px}
+ .row,.clients,nav{flex-wrap:wrap;gap:18px}
+ .hero h1{font-size:11vw}
+ .hero img,.band .split>img,.gallery img,.wide{height:65vw}
+ .collage{height:78vw}
+ .gallery>button:nth-child(n){grid-column:1}
+ .intro p{margin:0}
+ .band,.offers,.intro,.philosophy,.invite,.contact aside{padding-block:46px}
+ .clients{font-size:23px}
+ .logo{font-size:21px}
+ .btn{min-width:auto;gap:14px;padding:0 14px;font-size:15px}
+ nav{font-size:14px}
+ .contact aside{order:2}
+ footer .row{flex-direction:column}
+}
+.skip{position:absolute;left:1rem;top:-150px;background:white;padding:14px;z-index:5}
+.skip:focus{top:0}
+.menu{display:none}
+:focus-visible{outline:3px solid #995900;outline-offset:4px}
+.filters{display:flex;gap:12px;margin-bottom:32px}
+.filters button,.menu{border:1px solid var(--line);border-radius:8px;padding:10px 24px;font-size:16px}
+.filters button[aria-pressed=true]{background:var(--ink);color:white}
+.cards article{position:relative}
+.cards a:after{content:'';position:absolute;inset:0}
+.cards h3 span{color:var(--accent);font-size:22px}
+.cards article:hover h3{color:var(--accent)}
+.confirmation{padding:40px 0 96px}
+[role=alert]{color:#932618;font-weight:bold}
+button:disabled{opacity:.7;cursor:wait}
+dialog{max-width:100vw}
+dialog .row{flex-wrap:nowrap;gap:6px}
+dialog span{flex:1;text-align:center}
+@media(max-width:1100px){
+ .clients{font-size:22px;padding-right:0}
+ .hero .actions{gap:16px;flex-wrap:wrap}
+ .cards h3{font-size:26px}
+ .contact aside{padding-inline:6%}
+}
+@media(max-width:800px){
+ .menu{display:block;order:2;padding:10px 12px}
+ header nav{display:none}
+ header nav.open{display:flex;flex-direction:column;align-items:stretch;gap:6px}
+ header .wrap{min-height:76px}
+ header .btn{min-height:40px}
+ .clients{justify-content:flex-start}
+ .clients>small{width:100%}
+ .clients>div{font-size:20px}
+ .clients svg{width:40px}
+ .gallery img{height:60vw}
+ dialog img{height:65vh}
+ dialog .row{font-size:14px}
+ .intro h1,h2,.contact aside h2{font-size:clamp(32px,9vw,44px)}
+ .hero small{font-size:11px;letter-spacing:1px}
+ .hero small:before{width:18px;margin-right:8px}
+ .filters button{padding:10px 18px}
+}
+@media(max-width:490px){
+ header .btn{display:none}
+ header nav.open:after{display:none}
+ header nav.open+.btn{display:flex;order:4}
+ .logo{font-size:23px}
+ .contacts a,aside a{font-size:19px}
+}

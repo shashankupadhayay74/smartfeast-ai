@@ -1,0 +1,165 @@
+{
+  "names": [
+    "Landing Page",
+    "Our Concepts",
+    "About Us",
+    "Gallery",
+    "Contact",
+    "Book an Event"
+  ],
+  "intros": [
+    [
+      "CORPORATE EVENTS   /   COPENHAGEN",
+      "Unforgettable Events.",
+      "Unmatched Taste.",
+      "From the first toast to the last plate, we take care of the food, the room and the people around your table.",
+      "Explore Our Event Concepts   →"
+    ],
+    [
+      "OUR CONCEPTS",
+      "Events for every team.",
+      "Choose a starting point. We’ll tailor the menu, setting and service to your guest list and budget."
+    ],
+    [
+      "ABOUT US",
+      "Our story.",
+      "SmartFeast AI began with a love of food, good service and long evenings at the table."
+    ],
+    [
+      "GALLERY",
+      "Around the table.",
+      "Explore company parties, fine dining and themed events through the details that set the mood."
+    ],
+    [
+      "CONTACT",
+      "Let’s talk.",
+      "Have a question about menus, venues or pricing? Tell us what you’re planning."
+    ],
+    [
+      "BOOK AN EVENT",
+      "Plan your event.",
+      "Send us your event details for a tailored quote. We’ll confirm availability with you directly."
+    ]
+  ],
+  "concepts": [
+    {
+      "id": "wine",
+      "tag": "FIRMAFEST",
+      "name": "Company parties",
+      "description": "A welcome toast, dinner and a dance floor. We plan the evening around your team."
+    },
+    {
+      "id": "summer",
+      "tag": "SOMMERFESTER",
+      "name": "Summer events",
+      "description": "Long tables, open grills and cold drinks for a night under the lights."
+    },
+    {
+      "id": "christmas",
+      "tag": "JULEFROKOSTER",
+      "name": "Christmas parties",
+      "description": "Seasonal dishes and Danish traditions, served family-style or course by course."
+    },
+    {
+      "id": "street",
+      "tag": "FOOD STATIONS",
+      "name": "Street food",
+      "description": "Let your guests roam between stalls for fresh tacos and food cooked to order."
+    },
+    {
+      "id": "food",
+      "tag": "TASTING MENUS",
+      "name": "Fine dining",
+      "description": "A Michelin-inspired dinner with up to eleven courses and paired drinks."
+    },
+    {
+      "id": "fire",
+      "tag": "CUSTOM CONCEPTS",
+      "name": "Themed events",
+      "description": "From Oktoberfest to Caribbean BBQ, we match the menu, music and décor."
+    }
+  ],
+  "gallery": [
+    {
+      "id": "summer",
+      "caption": "Company parties  /  The summer table"
+    },
+    {
+      "id": "wine",
+      "caption": "Receptions  /  The first toast"
+    },
+    {
+      "id": "food",
+      "caption": "Fine dining  /  A seasonal menu"
+    },
+    {
+      "id": "hands",
+      "caption": "Behind the scenes  /  In the kitchen"
+    },
+    {
+      "id": "fire",
+      "caption": "Themed events  /  Open-fire cooking"
+    },
+    {
+      "id": "street",
+      "caption": "Street food  /  Tacos to order"
+    },
+    {
+      "id": "dinner",
+      "caption": "Company parties  /  Table settings"
+    },
+    {
+      "id": "party",
+      "caption": "Evening receptions  /  The venue"
+    }
+  ],
+  "history": [
+    "OUR HISTORY",
+    "20+ years in food and hospitality.",
+    "From an eleven-course dinner to a street food party, we’ve spent over two decades bringing people together around food. Tell us who’s coming and what they love. We’ll build the evening around them.",
+    "Get to know us   →"
+  ],
+  "offer": [
+    "WHAT WE OFFER",
+    "One team, from start to finish.",
+    "Tailor-made concepts",
+    "A theme that fits your team.",
+    "Planning & production",
+    "Venue, flowers and tableware.",
+    "Food & hospitality",
+    "Chefs, drinks and service.",
+    "Flexible budgets",
+    "Clear per-person pricing."
+  ],
+  "service": [
+    "FULL SERVICE",
+    "What’s included",
+    "✓",
+    "Venue booking and decoration",
+    "✓",
+    "Plates, cutlery and glassware",
+    "✓",
+    "Food and drinks",
+    "✓",
+    "Chefs and waiting staff",
+    "We price per person, so you can plan within your budget."
+  ],
+  "story": [
+    "OUR PHILOSOPHY",
+    "Good hosting starts with listening.",
+    "For more than 20 years, we’ve worked in food and hospitality. Our first question is always the same. How do you want your guests to feel?\n That answer guides everything from the choice of venue to the last dish we serve."
+  ],
+  "process": [
+    "BEHIND THE SCENES",
+    "How we work",
+    "01",
+    "Tell us your plans",
+    "Share your date, guest count and budget.",
+    "02",
+    "Meet your team",
+    "We match the venue, florist, chefs and drinks specialists to your event.",
+    "03",
+    "Enjoy the evening",
+    "We coordinate the room, kitchen and service so you can spend time with your guests."
+  ]
+}

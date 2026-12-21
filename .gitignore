@@ -1,0 +1,74 @@
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Credentials and local settings
+.env
+.env.*
+!/.env.example
+*.pem
+*.key
+credentials*.json
+secrets.*
+
+# Private inputs, design files and generated results
+/data/
+/designs/
+/output/
+/frontend/dist/
+/frontend/build/
+
+# Screenshots and image references
+screenshots/
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[wW][eE][bB][pP]
+*.gif
+*.bmp
+*.heic
+/frontend/node_modules/
+!/frontend/public/photos/*.jpg
+
+# Local configuration, credentials and database files
+*.env
+.envrc
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.kdbx
+*.sqlite*
+*.db*
+*.sql
+*.log
+*.code-workspace
+.vscode/
+.idea/
+.aws/
+.npmrc
+.netrc
+id_rsa*
+id_ed25519*
+*credential*
+*password*
+*secret*
+*token*
+*.zip
+*.bak
+
+# Dependencies and generated files
+node_modules/
+venv/
+dist/
+build/
+coverage/
+.cache/
+.vite/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+.DS_Store
+Thumbs.db
