@@ -12,8 +12,6 @@ SmartFeast AI is an event catering website built using AI-assisted software deve
 
 ## Project Screenshots
 
-Select any screenshot to view it at full resolution.
-
 ### Homepage
 
 <a href="screenshots/homepage.png">
